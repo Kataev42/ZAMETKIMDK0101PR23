@@ -4,6 +4,7 @@
 	{
 		static void Main(string[] args)
 		{
+
 		}
 		static void Output(Dictionary<string, string> Vivod)
 		{
@@ -21,6 +22,7 @@
 			zametki.Add(zagol, text);
 			return zametki;
 		}
+
 		static void Search(Dictionary<string, string> Vivod)
 		{
 			Console.WriteLine("Напишите заголовок для поиска");
@@ -40,6 +42,14 @@
 	
 
 
+		static void DelZametki(ref Dictionary<string, string> zametki)
+		{
+			Console.WriteLine("Напишите что удалить");
+			string del = Console.ReadLine();
+			zametki.Remove(del);
+
+
+		}
 
 	}
 }
