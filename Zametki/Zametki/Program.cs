@@ -4,7 +4,14 @@
 	{
 		static void Main(string[] args)
 		{
-			Console.WriteLine("Hello, World!");
+		
+		}
+		static void Output(Dictionary<string, string> Vivod)
+		{
+			foreach (var kvp in Vivod)
+			{
+				Console.WriteLine($"{kvp.Key}: {kvp.Value}");
+			}
 		}
 	}
 }
