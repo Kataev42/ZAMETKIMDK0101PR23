@@ -12,6 +12,21 @@
 			{
 				Console.WriteLine($"{kvp.Key}: {kvp.Value}");
 			}
+
+
 		}
+		static Dictionary<string, string> AddZametki(ref Dictionary<string, string> zametki)
+		{
+			Console.WriteLine("Напишите заголовок");
+			string zagol = Console.ReadLine();
+			Console.WriteLine("Напишите текст");
+			string text = Console.ReadLine();
+			zametki.Add(zagol, text);
+			return zametki;
+		}
+	
+
+
+
 	}
 }
