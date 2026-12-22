@@ -41,15 +41,5 @@
 		}
 	
 
-
-		static void DelZametki(ref Dictionary<string, string> zametki)
-		{
-			Console.WriteLine("Напишите что удалить");
-			string del = Console.ReadLine();
-			zametki.Remove(del);
-
-
-		}
-
 	}
 }
