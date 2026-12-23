@@ -4,7 +4,45 @@
 	{
 		static void Main(string[] args)
 		{
+			Dictionary<string,string> zametki = new Dictionary<string,string>();
+			bool exit = true;
+			Console.WriteLine("Заметки");
+			Console.WriteLine();
+			while (exit)
+			{
+				Console.WriteLine("1. Добавить");
+				Console.WriteLine("2. Посмотреть");
+				Console.WriteLine("3. Поиск");
+				Console.WriteLine("4. Удалить");
+				Console.WriteLine("5. Выход");
+				string choice = Console.ReadLine();
+				if (choice == "1")
+				{
+					AddZametki(ref zametki);
+				}
+				else if (choice == "2")
+				{
+					Output(zametki);
+				}
+				else if (choice == "3")
+				{
+					Search(zametki);
+				}
+				else if (choice == "4")
+				{
+					DelZametki(ref zametki);
+				}
+				else if (choice == "5")
+				{
+					Console.WriteLine("Пока");
+					exit = false;
+				}
+				else
+				{
+					Console.WriteLine("Нету такого варианта");
+				}
 
+			}
 		}
 		static void Output(Dictionary<string, string> Vivod)
 		{
